@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - Manoel Bruno</title>
+    <style>
+        /* --- CSS Personalizado --- */
+        
+        /* Reset básico e variáveis de cor */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --text-color: #333333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #1a252f);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+            flex: 1; /* Garante que o rodapé fique embaixo */
+        }
+
+        /* Seções e Cards */
+        section {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        /* Estilização do Perfil (Sobre Mim) */
+        .perfil-container {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .foto-perfil {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--accent-color);
+        }
+
+        /* Lista de Hobbies */
+        .hobbies-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .hobbies-list li {
+            background-color: var(--bg-color);
+            padding: 12px;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: 500;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--primary-color);
+            color: #bdc3c7;
+            text-align: center;
+            padding: 15px 20px;
+            margin-top: auto;
+            font-size: 0.9rem;
+        }
+
+        /* --- Responsividade (Mídia Query) --- */
+        @media (max-width: 600px) {
+            .perfil-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Manoel Bruno</h1>
+        <p>Estudante & Entusiasta do Conhecimento</p>
+    </header>
+
+    <main class="container">
+        
+        <!-- Seção Sobre Mim -->
+        <section id="sobre-mim">
+            <h2>Sobre Mim</h2>
+            <div class="perfil-container">
+                <!-- Foto do Brad Pitt inserida abaixo -->
+                <img class="foto-perfil" src="Imagens/silhueta.png" alt="Foto do Brad Pitt representando Manoel Bruno">
+                <p>Olá! Eu sou o Manoel Bruno. Sou um verdadeiro amante da tecnologia, literatura e matemática. Busco sempre expandir meus horizontes através do conhecimento, unindo a lógica das ciências exatas com a criatividade e reflexão proporcionadas pelos livros.</p>
+            </div>
+        </section>
+
+        <!-- Seção Hobbies -->
+        <section id="hobbies">
+            <h2>Hobbies</h2>
+            <p>No meu tempo livre, gosto de me manter em movimento e exercitar tanto o corpo quanto a mente. Minhas principais atividades são:</p>
+            <ul class="hobbies-list">
+                <li>🏃‍♂️ Atividades Físicas</li>
+                <li>📚 Estudar</li>
+                <li>📖 Ler Livros</li>
+                <li>💻 Tecnologia</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Rodapé obrigatório -->
+    <footer>
+        <p>Desenvolvido por: <strong>Manoel Bruno</strong> | Última atualização: Junho de 2026</p>
+    </footer>
+
+</body>
+</html>
